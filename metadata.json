@@ -1,0 +1,6 @@
+{
+  "name": "Smart Complaint Management System",
+  "description": "A clean, responsive college complaint submission, tracking, and administration portal with live statistics, interactive charts, and a Firestore-ready architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
